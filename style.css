@@ -1,0 +1,115 @@
+/* Registered Email: aryan748003@gmail.com */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#f4f4f4;
+}
+
+.container{
+    width:90%;
+    max-width:1000px;
+    margin:40px auto;
+    background:#fff;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 2px 10px rgba(0,0,0,0.1);
+}
+
+h1{
+    text-align:center;
+    margin-bottom:20px;
+    color:#333;
+}
+
+.btn{
+    display:inline-block;
+    background:#007bff;
+    color:#fff;
+    padding:10px 18px;
+    text-decoration:none;
+    border-radius:5px;
+    margin-bottom:20px;
+}
+
+.btn:hover{
+    background:#0056b3;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+table th,
+table td{
+    border:1px solid #ddd;
+    padding:12px;
+    text-align:center;
+}
+
+table th{
+    background:#007bff;
+    color:#fff;
+}
+
+table tr:nth-child(even){
+    background:#f9f9f9;
+}
+
+.edit,
+.delete{
+    text-decoration:none;
+    padding:6px 10px;
+    border-radius:4px;
+    color:#fff;
+    margin:0 3px;
+}
+
+.edit{
+    background:#28a745;
+}
+
+.edit:hover{
+    background:#218838;
+}
+
+.delete{
+    background:#dc3545;
+}
+
+.delete:hover{
+    background:#c82333;
+}
+
+form{
+    display:flex;
+    flex-direction:column;
+}
+
+input{
+    padding:10px;
+    margin-bottom:15px;
+    border:1px solid #ccc;
+    border-radius:5px;
+    font-size:16px;
+}
+
+button{
+    background:#007bff;
+    color:#fff;
+    padding:10px;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+    font-size:16px;
+}
+
+button:hover{
+    background:#0056b3;
+}
